@@ -2,7 +2,7 @@
 As the name suggests, the Data Collection Component of the plugin is used to collect Data. It is built to collect the satellite imagery, segmented image and some metadata of the building. It collects the data of all the [ways](https://wiki.openstreetmap.org/wiki/Way) that have the tag `building` in them.
 
 # Collecting the Data
-To collect the data, start JOSM with AutoBound plugin installed (you can also [run it from source]()) and [run the AutoBound Server](AutoBound Server.md). Next, [download an area](https://josm.openstreetmap.de/wiki/Help/Action/Download) from the OpenStreetMap Server. Enable aerial imagery from the [Imagery](https://josm.openstreetmap.de/wiki/Help/Menu/Imagery) menu. Try out different imageries to get the one you are satisfied with. Now, select the `Collect Data - AutoBound` item from the [Tools](https://josm.openstreetmap.de/wiki/Help/Menu/Tools) menu.
+To collect the data, start JOSM with AutoBound plugin installed (you can also [run it from source]()) and [run the AutoBound Server](https://github.com/BBloggsbott/autobound/wiki/AutoBound-Server). Next, [download an area](https://josm.openstreetmap.de/wiki/Help/Action/Download) from the OpenStreetMap Server. Enable aerial imagery from the [Imagery](https://josm.openstreetmap.de/wiki/Help/Menu/Imagery) menu. Try out different imageries to get the one you are satisfied with. Now, select the `Collect Data - AutoBound` item from the [Tools](https://josm.openstreetmap.de/wiki/Help/Menu/Tools) menu.
 
 # Where can I find my Images?
 All the data collected from using this plugin is saved in the base directory of the server, in the directory named "autoboundData". It will have a directories named "originalImages", "segmentedImages" and a file named "data.csv".

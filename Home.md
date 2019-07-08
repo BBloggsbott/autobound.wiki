@@ -8,4 +8,5 @@ AutoBound is a plugin for JOSM that can generate nodes for the boundaries of bui
 
 # Table of Contents
 1. [Home](Home.md)
-2. [Data Collection](Data Collection.md)
+2. [Data Collection](https://github.com/BBloggsbott/autobound/wiki/Data-Collection)
+3. [AutoBound Server](https://github.com/BBloggsbott/autobound/wiki/AutoBound-Server)
