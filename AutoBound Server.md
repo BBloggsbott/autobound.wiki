@@ -1,4 +1,3 @@
-# AutoBound Server
 This server is the heart of the AutoBound plugin. It can be downloaded from [here](https://github.com/BBloggsbott/autoboundserver). It is currently under development. 
 
 # Running the Development version

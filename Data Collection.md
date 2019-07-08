@@ -1,4 +1,3 @@
-# Data Collection
 As the name suggests, the Data Collection Component of the plugin is used to collect Data. It is built to collect the satellite imagery, segmented image and some metadata of the building. It collects the data of all the [ways](https://wiki.openstreetmap.org/wiki/Way) that have the tag `building` in them.
 
 # Collecting the Data
