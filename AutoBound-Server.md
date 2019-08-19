@@ -26,4 +26,4 @@ $ python run.py
 Now the server will start to listen for requests at `http://localhost:5000`. This port can be modified by editing the `run.py` file.
 
 # Docker Image of the server
-Once the development of the server is complete, a docker image with the server set up will be made available.
+The docker image for the server can be found [here](https://cloud.docker.com/u/bbloggsbott/repository/docker/bbloggsbott/autoboundserver).
